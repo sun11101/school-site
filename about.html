@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>关于 - 科技风小站</title>
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        html { scroll-behavior: smooth; animation: pageFade 0.7s cubic-bezier(0.25,0.1,0.25,1); }
+        @keyframes pageFade { from{opacity:0;transform:translateY(10px)} to{opacity:1;transform:translateY(0)} }
+        
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #eef2f7 100%);
+            font-family: -apple-system, BlinkMacFont, "微软雅黑", sans-serif;
+            color: #1d1d1f;
+        }
+        nav {
+            backdrop-filter: blur(12px);
+            background: rgba(255,255,255,0.7);
+            border-bottom:1px solid rgba(0,0,0,.08);
+            padding:18px 0; text-align:center; position:sticky; top:0; z-index:99;
+        }
+        nav a {
+            text-decoration:none; color:#424245; font-size:15px; margin:0 22px; transition:all .3s;
+        }
+        nav a:hover { color:#007aff; }
+
+        .wrap {
+            max-width:750px; margin:90px auto; padding:0 30px;
+            opacity:0; animation:contentFade 0.8s .2s forwards cubic-bezier(0.25,0.1,0.25,1);
+        }
+        @keyframes contentFade { to{opacity:1;transform:translateY(0)} }
+
+        h2 { text-align:center; font-size:29px; font-weight:500; margin-bottom:30px; }
+        .text {
+            background:rgba(255,255,255,.6); padding:28px; border-radius:16px;
+            line-height:2.1; color:#515154; border:1px solid rgba(0,0,0,.05);
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html">首页</a>
+        <a href="tool.html">实用工具箱</a>
+        <a href="about.html">关于本站</a>
+    </nav>
+    <div class="wrap">
+        <h2>设计理念</h2>
+        <div class="text">
+            形式主义堆得满，宣传口号吹上天<br>
+            管理死板教条，条条框框折腾学生<br>
+            教学流于表面，真东西学不到<br>
+            表面光鲜内里一般，徒有职教名校虚名罢了
+        </div>
+    </div>
+</body>
+</html>

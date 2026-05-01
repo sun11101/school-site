@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人极简科技站</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            animation: pageFade 0.7s cubic-bezier(0.25, 0.1, 0.25, 1);
+        }
+
+        @keyframes pageFade {
+            from { opacity: 0; transform: translateY(10px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+        body {
+    background: url("bg.png.png") no-repeat center center;
+    background-size: cover;
+    background-attachment: fixed;
+    background-color: rgba(255,255,255,0.7);
+    background-blend-mode: overlay;
+    font-family: -apple-system, BlinkMacSystemFont, "微软雅黑", sans-serif;
+    min-height: 100vh;
+    color: #1d1d1f;
+    transition: all 0.4s ease;
+}
+
+        /* 修复后的导航：居中、磨砂、深灰色丝滑下划线 */
+        nav {
+            backdrop-filter: blur(12px);
+            background-color: rgba(255, 255, 255, 0.7);
+            border-bottom: 1px solid rgba(0,0,0,0.08);
+            padding: 18px 0;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 99;
+        }
+
+        nav a {
+            position: relative;
+            text-decoration: none;
+            color: #424245;
+            font-size: 15px;
+            margin: 0 22px;
+            transition: color 0.3s ease;
+        }
+
+        /* 深灰色下划线，和整体风格统一 */
+        nav a::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -6px;
+            width: 0;
+            height: 2px;
+            background-color: #1d1d1f;
+            transition: width 0.3s cubic-bezier(0.25, 0.1, 0.25, 1);
+        }
+
+        nav a:hover::after {
+            width: 100%;
+        }
+
+        nav a:hover {
+            color: #1d1d1f;
+        }
+
+        /* 恢复文字居中效果 */
+        .wrap {
+            max-width: 900px;
+            margin: 100px auto 0;
+            padding: 0 30px;
+            text-align: center;
+            opacity: 0;
+            animation: contentFade 0.8s 0.2s forwards cubic-bezier(0.25, 0.1, 0.25, 1);
+        }
+
+        @keyframes contentFade {
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h1 {
+            font-size: 42px;
+            font-weight: 500;
+            letter-spacing: 2px;
+            margin-bottom: 24px;
+        }
+        .desc {
+            font-size: 17px;
+            color: #6e6e73;
+            line-height: 2;
+        }
+        .tag {
+            display: inline-block;
+            margin-top: 35px;
+            padding: 10px 26px;
+            border-radius: 99px;
+            background: rgba(0,0,0,0.05);
+            color: #1d1d1f;
+            font-size: 14px;
+        }
+        /* 文字hover放大凸出效果 */
+.hover-text {
+    font-size: 17px;
+    color: #6e6e73;
+    line-height: 1.8;
+    text-align: center;
+    margin: 15px auto; /* 上下间距15px，水平自动居中 */
+    display: block; /* 改成块级元素，独占一行，排版更整齐 */
+    transition: all 0.3s cubic-bezier(0.25, 0.1, 0.25, 1);
+    max-width: 600px; /* 限制文字最大宽度，避免在宽屏上太散 */
+}
+
+.hover-text:hover {
+    transform: scale(1.05) translateY(-2px);
+    color: #1d1d1f;
+    text-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html">首页</a>
+        <a href="tool.html">实用工具箱</a>
+        <a href="about.html">关于本站</a>
+    </nav>
+
+    <div class="wrap">
+         <h1>广饶县职业中等专业学校</h1>
+    <p class="hover-text">有点高的升本率 | 超短的发型</p>
+    <p class="hover-text">内心是绝望的 教室是窒息的 高三是没有空调的</p>
+</div>
+</body>
+</html>
